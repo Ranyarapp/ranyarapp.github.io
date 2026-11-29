@@ -1,0 +1,45 @@
+{
+  "economy": {
+    "version": 4,
+    "credit_seconds": 120,
+    "daily": { "allowance": 0, "reset_hour_local": 4 },
+    "visit": { "seconds": 10, "rewards": [30, 30, 30, 30, 30], "cooldown_s": 20 },
+    "invite": { "reward": 40, "invitee_reward": 40, "cap_per_day": 2, "min_away_s": 10 },
+    "gift": { "revoked_serials": [] },
+    "trial": {
+      "enabled": false,
+      "days": 30,
+      "landing_days": 7,
+      "landing_allowance": 50,
+      "landing_gift": 150
+    },
+    "streak": { "bonus_day7": 40, "freeze_per_7d": 1 },
+    "welcome_back": { "after_7d": 40, "after_14d": 80, "cooldown_days": 30 }
+  },
+  "reward_links": [
+    {
+      "title": "مایندمپ - نقشه ذهنی حرفه‌ای",
+      "url": "https://mindimap.com",
+      "weight": 40
+    },
+    {
+      "title": "نقشه ذهنی و فلوچارت با هوش مصنوعی",
+      "url": "https://cafebazaar.ir/app/com.mindimap",
+      "weight": 35
+    },
+    {
+      "title": "مدیریت بنزین و هزینه‌های خودرو با رانیار",
+      "url": "https://cafebazaar.ir/app/com.sepehri.ranyar",
+      "weight": 25
+    }
+  ],
+  "messages": [
+    {
+      "id": "welcome-1",
+      "date": "2026-11-28",
+      "title": "به Yaz خوش آمدید",
+      "body": "برای شروع، دکمهٔ میکروفن را نگه دارید و صحبت کنید. هر ۱۲۰ ثانیه یک اعتبار مصرف می‌شود.",
+      "url": ""
+    }
+  ]
+}
